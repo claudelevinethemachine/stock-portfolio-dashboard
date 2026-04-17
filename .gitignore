@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Dependencies
+.venv/
+venv/
+env/
+node_modules/
+
+# Database
+*.db
+*.sqlite
+
+# API keys
+*api_key*
+*_key.txt
+
+# Financial statements and personal data
+*.pdf
+*.csv
+data/
+
+# macOS
+.DS_Store
